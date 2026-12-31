@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="A secret New Year love story made with love for Bubu.">
+    <title>Our Little Forever ❤️</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Cormorant+Garamond:wght@500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loader" role="status" aria-label="Loading our story">
+        <span class="loader-heart">♥</span>
+        <p>Gathering our little memories…</p>
+    </div>
+    <canvas id="fx" aria-hidden="true"></canvas>
+    <div id="bar" aria-hidden="true"></div>
+    <span class="custom-cursor" aria-hidden="true"></span>
+    <span class="custom-cursor-dot" aria-hidden="true"></span>
+    <div id="lock">
+        <div class="entry-card">
+            <div class="entry-topline">
+                <span><i></i> A SECRET WORLD, MADE WITH LOVE</span>
+                <span class="entry-code">FOR BUBU · ALWAYS</span>
+            </div>
+            <div class="entry-content">
+                <div class="entry-copy">
+                    <p class="entry-kicker">A little surprise, just for you</p>
+                    <h1>Hey Bubu!<span> ♥</span></h1>
+                    <p class="entry-intro">I made a little world for you. <b>Only you can unlock it.</b></p>
+                    <p class="entry-to">A secret love story, made with all my heart. <span>♥</span></p>
+                    <form id="pw">
+                        <label for="pass">Your secret password</label>
+                        <div class="entry-form-row">
+                            <input type="password" id="pass" placeholder="The word only you know"
+                                aria-label="Secret password" autocomplete="current-password" required>
+                            <button>Unlock My Heart <span aria-hidden="true">♥</span></button>
+                        </div>
+                        <p id="err" role="alert"></p>
+                    </form>
+                    <div class="entry-footnote"><span>✦</span> Made with all my love, just for you.</div>
+                </div>
+                <div class="entry-art" aria-hidden="true">
+                    <div class="entry-orbit orbit-one"></div>
+                    <div class="entry-orbit orbit-two"></div>
+                    <div class="entry-moon"><span>♥</span></div>
+                    <span class="entry-star star-one">✦</span>
+                    <span class="entry-star star-two">✧</span>
+                    <span class="entry-star star-three">✦</span>
+                    <span class="entry-float-heart heart-one">♥</span>
+                    <span class="entry-float-heart heart-two">♥</span>
+                    <div class="entry-postmark">ONLY<br>FOR<br>YOU</div>
+                    <div class="entry-ground"></div>
+                    <div class="entry-art-caption">our little forever</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="doors" aria-hidden="true"><i></i><i></i></div>
+    <main id="site" hidden>
+        <nav aria-label="Main navigation">
+            <button id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+            <div id="links"></div>
+        </nav>
+        <header id="home">
+            <p class="hero-kicker">A SECRET WORLD MADE WITH LOVE</p>
+            <h1>Happy New Year,<br>My Love! <span>❤️</span></h1>
+            <p>Another year, another thousand reasons to love you.</p>
+            <div class="couple dance" aria-label="A little animated illustration of us"></div>
+            <p class="hero-note"><b>For my Bubu.</b> A whole little world, made just for you and me.</p>
+            <a class="start-link" href="#date">Start Our Love Story <span>↓</span></a>
+            <span class="hero-scroll">SCROLL TO OUR FIRST CHAPTER</span>
+        </header>
+        <section id="world" data-n="New Year World">
+            <p class="section-kicker">OUR LITTLE UNIVERSE</p>
+            <h2>Our New Year World ✨</h2>
+            <div class="world-stage">
+                <div id="w3" aria-label="Animated New Year world with a heart-shaped collage of our photos"></div>
+                <div class="world-heart-photos" id="world-heart-photos" aria-label="Our photos arranged in a heart">
+                    <img src="assets/images/photo1.jpg" alt="Your shoulder, my spot" loading="lazy">
+                    <img src="assets/images/photo7.jpg" alt="My favourite smile" loading="lazy">
+                    <img src="assets/images/photo8.jpg" alt="Close to you" loading="lazy">
+                    <img src="assets/images/photo6.jpg" alt="Never letting go" loading="lazy">
+                    <img src="assets/images/photo12.jpg" alt="The little things you do" loading="lazy">
+                    <img src="assets/images/photo4.jpg" alt="A proud day" loading="lazy">
+                    <img src="assets/images/photo2.jpg" alt="Out and about" loading="lazy">
+                    <img src="assets/images/photo5.jpg" alt="23 Oct 2025" loading="lazy">
+                    <img src="assets/images/photo9.jpg" alt="Filter fun" loading="lazy">
+                    <img src="assets/images/photo10.jpg" alt="Puppy face" loading="lazy">
+                    <img src="assets/images/photo11.jpg" alt="My puppy Bubu" loading="lazy">
+                    <img src="assets/images/photo3.jpg" alt="Big kid Bubu" loading="lazy">
+                </div>
+                <figure class="world-photo">
+                    <img src="assets/images/photo7.jpg" alt="A favourite photo of us in our New Year world" loading="lazy">
+                    <figcaption>Our favourite memory ♥</figcaption>
+                </figure>
+            </div>
+            <button data-w="walk">🚶 Walk together</button>
+            <button data-w="hug">🤗 Hug</button>
+            <button data-w="fire">🎆 Fireworks</button>
+        </section>
+        <section id="date" data-n="Our Beginning">
+            <p class="section-kicker">CHAPTER ONE · THE BEGINNING</p>
+            <h2>16 July 2025 ❤️</h2>
+            <p class="beginning-caption">The day you said those three magical words… <b>I LOVE YOU.</b></p>
+            <figure class="first-photo">
+                <img src="assets/images/photo7.jpg" alt="A favourite photograph from our story">
+                <figcaption>One little moment, forever in my heart <span>♥</span></figcaption>
+            </figure>
+            <div id="scene">
+                <div class="scene-stars" aria-hidden="true"></div>
+                <div class="balcony-rail" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="date-sign" aria-label="16 July 2025"><span>16 July 2025</span><b>♥</b></div>
+                <div class="neon-love" aria-label="I Love You"><span>I Love You</span><b>♥</b></div>
+                <div class="fairy-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="rose-left" aria-hidden="true">🌹 🌹 🌹 🌹</div>
+                <div class="candles" aria-hidden="true"><i></i><i></i><i></i></div>
+                <div class="teddy" aria-label="Teddy bear holding a heart">
+                    <div class="teddy-ear left"></div><div class="teddy-ear right"></div>
+                    <div class="teddy-face">•ᴗ•</div><div class="teddy-heart">Forever Together ❤️</div>
+                </div>
+                <div class="lantern" aria-hidden="true"><i></i></div>
+                <div class="floating-hearts" aria-hidden="true">♥　♥　♥　♥</div>
+                <div class="petals" aria-hidden="true"></div>
+                <div class="sun"></div>
+                <div class="lights" aria-hidden="true">💡🌟💡🌟💡🌟💡🌟💡</div>
+                <p id="cap16" aria-live="polite"></p>
+                <div class="gh" aria-hidden="true">💖</div>
+                <div class="couple" id="cast" aria-hidden="true"></div>
+                <div id="bq" aria-hidden="true">💐</div>
+                <div class="garden" aria-hidden="true">🌷🕯️🌹🕯️🌸🕯️🌹🕯️🌷</div>
+            </div>
+            <button id="run">▶ Relive Our First Date ❤️</button>
+            <button id="tune">🎵 Play music</button>
+            <div class="card" id="msg" hidden>
+                <p>That day was not just a date. It became one of the most beautiful memories of my life.</p>
+                <p>Your smile, those little moments and especially those three magical words — I LOVE YOU.</p>
+                <p>16 July 2025 will always have a permanent place in my heart. Thank you for making it unforgettable, Bubu. ❤️</p>
+            </div>
+        </section>
+        <section id="story" data-n="Our Journey">
+            <p class="section-kicker">THE CHAPTERS THAT MADE US</p>
+            <h2>Our Beautiful Journey</h2>
+            <p class="section-intro">Add the dates, photographs and details that make each milestone truly ours.</p>
+            <div id="line"></div>
+        </section>
+        <section id="gallery" data-n="Photos">
+            <p class="section-kicker">A LITTLE ALBUM OF US</p>
+            <h2>Our Memory Gallery</h2>
+            <div id="cats" aria-label="Filter memories"></div>
+            <div id="grid"></div>
+        </section>
+        <section id="far" data-n="Distance">
+            <p class="section-kicker">TWO CITIES · ONE HEART</p>
+            <h2>Miles Apart, Hearts Together</h2>
+            <div class="distance-hearts" aria-hidden="true"><span>♥</span><i></i><span>♥</span></div>
+            <div id="map" aria-label="Map showing our two cities"></div>
+            <p id="dist"></p>
+            <p class="big">Different places, same heartbeat. ❤️</p>
+            <p>Distance cannot make me love you any less. You are always close to my heart.</p>
+            <div class="card distance-notes">
+                <h3>Things I Miss About You</h3>
+                <p>Your laugh, our long calls and feeling safe in your arms.</p>
+            </div>
+            <div class="couple walk" aria-hidden="true"></div>
+        </section>
+        <section id="letters" data-n="Love Letters">
+            <p class="section-kicker">OPEN A LITTLE LOVE, WHENEVER YOU NEED IT</p>
+            <h2>Open When… 💌</h2>
+            <div id="env"></div>
+        </section>
+        <section id="reasons" data-n="100 Reasons">
+            <p class="section-kicker">ONE HUNDRED LITTLE REMINDERS</p>
+            <h2>100 Reasons Why I Love You</h2>
+            <div class="card reason-display" id="reason" aria-live="polite"></div>
+            <div class="reason-controls">
+                <button data-r="previous" aria-label="Previous reason">← Previous</button>
+                <button data-r="random">Tell Me Why You Love Me ❤️</button>
+                <button data-r="next" aria-label="Next reason">Next →</button>
+            </div>
+        </section>
+        <section id="games" data-n="Love Games">
+            <p class="section-kicker">PLAY A LITTLE GAME WITH ME</p>
+            <h2>Our Love Games 🎮</h2>
+            <div id="tabs"></div>
+            <div class="card" id="game" aria-live="polite"></div>
+        </section>
+        <section id="music" data-n="Playlist">
+            <p class="section-kicker">OUR SONGS, OUR LITTLE MEMORIES</p>
+            <h2>Our Love Playlist 🎵</h2>
+            <div class="card">
+                <img id="disc" src="assets/images/photo7.jpg" alt="Our playlist album cover">
+                <p id="song" aria-live="polite"></p>
+                <input type="range" id="seek" min="0" max="100" value="0" aria-label="Song progress">
+                <div><button id="prev" aria-label="Previous song">⏮</button><button id="play">▶ Play</button><button id="next" aria-label="Next song">⏭</button></div>
+                <label>Volume <input type="range" id="vol" max="1" step=".05" value=".7" aria-label="Volume"></label>
+            </div>
+            <audio id="au" preload="auto"></audio>
+        </section>
+        <section id="scratch" data-n="Surprises">
+            <p class="section-kicker">A LITTLE SURPRISE UNDER THE SURFACE</p>
+            <h2>Scratch to Reveal 💛</h2>
+            <div class="scratch-cards">
+                <article class="scratch-card">
+                    <p>You are my favourite notification. ❤️</p>
+                    <canvas width="320" height="200" aria-label="Scratch to reveal a message"></canvas>
+                    <button class="scratch-reveal">Reveal without scratching</button>
+                    <small class="scratch-status" role="status">Scratch the golden layer to uncover your message.</small>
+                </article>
+                <article class="scratch-card">
+                    <p>You make ordinary days feel special. ✨</p>
+                    <canvas width="320" height="200" aria-label="Scratch to reveal a message"></canvas>
+                    <button class="scratch-reveal">Reveal without scratching</button>
+                    <small class="scratch-status" role="status">Scratch the golden layer to uncover your message.</small>
+                </article>
+                <article class="scratch-card">
+                    <p>One real, long hug is waiting for you. 🤗</p>
+                    <canvas width="320" height="200" aria-label="Scratch to reveal a message"></canvas>
+                    <button class="scratch-reveal">Reveal without scratching</button>
+                    <small class="scratch-status" role="status">Scratch the golden layer to uncover your message.</small>
+                </article>
+            </div>
+        </section>
+        <section id="bucket" data-n="Our Dreams">
+            <p class="section-kicker">A FUTURE FULL OF LITTLE DREAMS</p>
+            <h2>Our Future Bucket List ✨</h2>
+            <div class="card" id="list"></div>
+        </section>
+        <section id="capsule" data-n="Future Letter">
+            <p class="section-kicker">A NOTE FOR THE US WE'LL BECOME</p>
+            <h2>A Letter From Our Future ❤️</h2>
+            <div id="cap"></div>
+        </section>
+        <section id="ny" data-n="New Year 2027">
+            <p class="section-kicker">OUR NEXT CHAPTER STARTS NOW</p>
+            <div class="confetti" aria-hidden="true"></div>
+            <div class="year-display" aria-hidden="true">2027</div>
+            <h2>Happy New Year 2027, My Love! ❤️</h2>
+            <div class="count" id="nyc" aria-live="polite"></div>
+            <p class="big" id="wish"></p>
+            <p class="year-promise">Another year, another thousand reasons to love you. Let's make 2027 beautiful together.</p>
+            <div class="couple dance" aria-hidden="true"></div>
+            <button id="ny-music">🎵 Play our New Year song</button>
+            <button id="celebrate">🎆 Celebrate us</button>
+        </section>
+        <section id="final" data-n="Forever">
+            <p class="section-kicker">ONE LAST THING, BUBU…</p>
+            <h2>No matter how many miles separate us…</h2>
+            <p class="big">My heart will always choose you. I choose you today, tomorrow and in every lifetime. ❤️</p>
+            <figure class="first-photo final-photo">
+                <img src="assets/images/photo7.jpg" alt="One of our favourite memories together">
+                <figcaption>My favourite person, always <span>♥</span></figcaption>
+            </figure>
+            <div class="couple sit" aria-hidden="true"></div>
+            <button id="open">Read My Letter 💌</button>
+            <div class="card" id="letter" hidden></div>
+            <button id="replay-story">Start Our Love Story Again ❤️</button>
+            <div class="last-surprise card">
+                <h3>One Last Surprise…</h3>
+                <p id="surprise-progress">Explore our little world to unlock this surprise.</p>
+                <button id="last-surprise" disabled>🔒 One Last Surprise…</button>
+            </div>
+        </section>
+        <footer>
+            <p class="footer-love">OUR LITTLE FOREVER ❤️</p>
+            <button id="surprise">🎁 Surprise me</button>
+            <button id="compl">💬 Compliment me</button>
+            <button id="secret" aria-label="Secret">·</button>
+        </footer>
+        <button id="top" aria-label="Back to top">↑</button>
+        <div id="slide-controls" aria-label="Page navigation">
+            <button id="slide-prev" type="button" aria-label="Previous page">‹ Prev</button>
+            <span id="slide-count" aria-live="polite"></span>
+            <button id="slide-next" type="button" aria-label="Next page">Next ›</button>
+        </div>
+    </main>
+    <dialog id="box">
+        <div id="boxc"></div><button id="close">Close</button>
+    </dialog>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
