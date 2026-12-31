@@ -281,12 +281,28 @@ $$(".scratch-card canvas").forEach(canvas => {
         save(storageKey, true);
         setTimeout(() => canvas.remove(), 450);
     };
-    context.fillStyle = "#c9a15a";
+    const gold = context.createLinearGradient(0, 0, canvas.width, canvas.height);
+    gold.addColorStop(0, "#f7df9b");
+    gold.addColorStop(.25, "#c89a48");
+    gold.addColorStop(.55, "#ffeab2");
+    gold.addColorStop(.78, "#b8873b");
+    gold.addColorStop(1, "#efd27f");
+    context.fillStyle = gold;
     context.fillRect(0, 0, canvas.width, canvas.height);
-    context.fillStyle = "#4a0d23";
-    context.font = "24px serif";
+    context.globalAlpha = .16;
+    context.fillStyle = "#fff7d6";
+    for (let x = -canvas.height; x < canvas.width + canvas.height; x += 14) {
+        context.fillRect(x, 0, 3, canvas.height);
+    }
+    context.globalAlpha = 1;
+    context.fillStyle = "#5b1c35";
+    context.font = "700 24px Georgia, serif";
     context.textAlign = "center";
+    context.textBaseline = "middle";
+    context.shadowColor = "#fff1b8";
+    context.shadowBlur = 8;
     context.fillText("Scratch here 💛", canvas.width / 2, canvas.height / 2);
+    context.shadowBlur = 0;
     context.globalCompositeOperation = "destination-out";
     const point = e => {
         const q = canvas.getBoundingClientRect();
